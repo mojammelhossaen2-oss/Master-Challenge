@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arrow Escape: Master Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Arrow Escape: Master Challenge</h1>
+      <div class="hud">
+        <div>Level: <span id="levelNum">1</span></div>
+        <div>Time: <span id="time">--</span>s</div>
+        <div>Lives: <span id="lives">3</span></div>
+      </div>
+    </header>
+
+    <main>
+      <div id="message" class="message">অপসারণের সঠিক ক্রম অনুসরণ করুন</div>
+      <div id="grid" class="grid"></div>
+      <div class="controls">
+        <button id="restartBtn">Restart Level</button>
+        <button id="nextBtn" hidden>Next Level</button>
+      </div>
+    </main>
+
+    <footer>
+      <small>Developed for Arrow Escape challenge. Click arrows in correct order. Locked arrows can't be clicked.</small>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
